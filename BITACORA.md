@@ -5,7 +5,12 @@ Dirección: https://jtbarzallo.github.io/HTML-GitHub-/piano-jat/ · Copia en Cla
 ## 1 ene 2027: repositorio propio (Piano-jat)
 - Copiado desde HTML-GitHub-/piano-jat. La página que se usa y la aplicación de Android siguen saliendo de ese repositorio.
 - No se copiaron la llave de firma de Android (`jat.keystore`) ni su contraseña: este repositorio es público. Para armar la APK aquí hacen falta la llave y la variable `JAT_CLAVE`.
-- Canciones pedidas: de 46 a 75, con más éxitos de ABBA y de José Luis Perales. Son nombres que llevan a buscarlas; las canciones con dueño no se incluyen.
+- La lista de canciones pedidas es la de `pedidas.js`, igual a la de la página publicada. Son nombres que llevan a buscarlas; las canciones con dueño no se incluyen.
+
+## 1 ene 2027 (tarde 2): cancionero, versión para cantar y lista única de canciones
+- Botón «Letra»: Jorge pega la letra, se reparte por sílabas sobre la melodía y lleva los acordes encima (deducidos de las notas). Cada línea se puede corregir mientras suena.
+- «Completa» o «Para cantar»: calla la nota más alta de la mano derecha (la melodía).
+- Las canciones pedidas salen de `canciones/pedidas.txt` (`python3 canciones/repartir.py` las pasa a Piano JAT y Fingerstyle JAT).
 
 ## 1 ene 2027 (tarde): aplicación para Android, escalera para leer partituras y escalas
 - **Android (Xiaomi)**, carpeta `android/`: la misma página dentro de una APK; abre sin internet, encuentra sola las XML y MIDI, «Abrir con», micrófono, pantalla completa, respaldo solo en Descargas/Piano JAT y botón de actualizar. Se compila y prueba sola en GitHub (`piano.yml`).
