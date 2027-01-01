@@ -7,6 +7,17 @@ Dirección: https://jtbarzallo.github.io/HTML-GitHub-/piano-jat/ · Copia en Cla
 - No se copiaron la llave de firma de Android (`jat.keystore`) ni su contraseña: este repositorio es público. Para armar la APK aquí hacen falta la llave y la variable `JAT_CLAVE`.
 - La lista de canciones pedidas es la de `pedidas.js`, igual a la de la página publicada. Son nombres que llevan a buscarlas; las canciones con dueño no se incluyen.
 
+## 1 ene 2027 (tarde 5): solo páginas sin suscripción
+**Pedido de Jorge:** «tiene que ser páginas que no pidan suscripción».
+**Hecho:** se quitó MuseScore. Al tocar una canción que no tiene, salen debajo las páginas gratis y sin cuenta: BitMidi, MIDI World y Google sin las que cobran (lista `CAT_NO` en `canciones/catalogo.js`). Otro toque las esconde.
+**Revisado el 1 ene 2027:** BitMidi da el archivo directo; MIDI World tiene menos canciones. Hay poca música en español en estas páginas. Google puede mostrar alguna página de pago que no esté en la lista.
+**Pruebas:** `canciones/prueba.py` sin fallas.
+
+## 1 ene 2027 (tarde 4): buscar en otros sitios
+**Pedido de Jorge:** «si no la encuentro en MuseScore, puede buscarla en otro lado»; «cualquier archivo que se pueda abrir en las aplicaciones».
+**Otros sitios:** al tocar una canción se abre MuseScore y debajo de ella quedan los botones Todo Internet (Google con los formatos que la app abre), BitMidi y MIDI World. Lo que no está en la lista se escribe en el buscador y se busca igual. Código en `canciones/catalogo.js`.
+**Pruebas:** `canciones/prueba.py` sin fallas. **Límite:** la app no lee PDF, así que no se busca.
+
 ## 1 ene 2027 (tarde 3): carpetas de canciones
 **Pedido de Jorge (por voz):** carpetas para encontrar mejor las canciones, por artista o por nombre de canción, en orden alfabético, amigable en un teléfono pequeño.
 **Hecho:** «Carpetas de canciones»: dos formas de verlas, buscador que no necesita tildes y ✔ en las que ya tiene. Las pedidas y las suyas van juntas; si no se sabe quién la canta, queda en «Sin artista», al final.
